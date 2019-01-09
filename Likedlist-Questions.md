@@ -1,4 +1,5 @@
 ## Merge two sorted linked lists
+
 ```
 # Function to merge two sorted linked list. 
 def mergeLists(head1, head2): 
