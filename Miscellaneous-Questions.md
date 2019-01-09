@@ -1,0 +1,4 @@
+- Tell me five cloud design patterns
+- what is circuit breaker pattern
+- what are symmetric and asymmetric cryptographic algorithms
+- What is DES and RSA
